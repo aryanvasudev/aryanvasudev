@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 68" width="460" height="68" role="img" aria-label="Aryan Vasudev — CSE at PEC, Chandigarh, Developer and Founder">
-  <rect x="2" y="10" width="48" height="48" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.25" />
-  <path d="M17 44 L26 22 L35 44 M20.2 36.5 H31.8" fill="none" stroke="#F0F6FC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-  <text x="66" y="32" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4">Aryan Vasudev</text>
-  <text x="66" y="51" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">CSE @ PEC, Chandigarh  ·  Developer &amp; Founder</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 160" width="840" height="160" role="img" aria-label="Aryan Vasudev — Building calm, local-first software and practical AI tools">
+  <defs>
+    <pattern id="dots-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.55" />
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="838" height="158" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <rect x="2" y="2" width="836" height="156" rx="13" fill="url(#dots-dark)" />
+  <text x="420" y="54" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2">DEVELOPER &amp; FOUNDER  ·  CSE @ PEC, CHANDIGARH</text>
+  <text x="420" y="95" text-anchor="middle" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.5">Calm, local-first software &amp; practical AI tools.</text>
+  <line x1="392" y1="118" x2="448" y2="118" stroke="#30363D" stroke-width="2" stroke-linecap="round" />
 </svg>
