@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 134" width="412" height="134" role="img" aria-label="Sapience — sapience-01.vercel.app">
-  <rect x="1" y="1" width="410" height="132" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
-  <text x="24" y="36" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600">Sapience</text>
-  <text x="388" y="35" text-anchor="end" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">sapience-01.vercel.app ↗</text>
-  <text x="24" y="66" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Turn YouTube lectures into interactive lessons.</text>
-  <text x="24" y="86" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Chapters, adaptive quizzes, FSRS &amp; study rooms.</text>
-  <text x="24" y="114" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Next.js · TypeScript · Supabase · Gemini</text>
-</svg>
