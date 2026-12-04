@@ -3,7 +3,7 @@
   <img alt="Aryan Vasudev — Developer & Founder, CSE @ PEC, Chandigarh" src="./assets/banner-light.svg" width="100%">
 </picture>
 
-CS undergrad at PEC, Chandigarh. I build practical web apps, AI study tools, and local-first software.
+I build practical web apps, AI study tools, and local-first software.
 
 ## Building
 
@@ -29,7 +29,6 @@ CS undergrad at PEC, Chandigarh. I build practical web apps, AI study tools, and
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
