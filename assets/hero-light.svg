@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Aryan Vasudev — Developer and Founder, CSE at PEC, Chandigarh">
+  <defs>
+    <clipPath id="card-light">
+      <rect x="0.5" y="0.5" width="1199" height="259" rx="16"/>
+    </clipPath>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5f7ff"/>
+      <stop offset="0.55" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#ecfeff"/>
+    </linearGradient>
+    <radialGradient id="aura-left-light" cx="220" cy="40" r="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura-right-light" cx="980" cy="220" r="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.5" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#card-light)">
+    <rect width="1200" height="260" fill="url(#bg-light)"/>
+    <rect width="1200" height="260" fill="url(#grid-light)"/>
+    <rect width="1200" height="260" fill="url(#aura-left-light)"/>
+    <rect width="1200" height="260" fill="url(#aura-right-light)"/>
+    <path d="M0 198 C 280 156, 480 238, 760 196 C 960 166, 1090 212, 1200 184 L 1200 260 L 0 260 Z" fill="url(#wave-light)" fill-opacity="0.14"/>
+    <path d="M0 218 C 320 250, 560 176, 860 216 C 1020 236, 1120 206, 1200 220 L 1200 260 L 0 260 Z" fill="url(#wave-light)" fill-opacity="0.22"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="16" fill="none" stroke="#cbd5e1"/>
+
+  <g text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <text x="600" y="124" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#0f172a">Aryan Vasudev</text>
+    <text x="600" y="168" font-size="20" font-weight="400" letter-spacing="0.2" fill="#475569">Developer &amp; Founder  ·  CSE @ PEC, Chandigarh</text>
+  </g>
+</svg>
