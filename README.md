@@ -1,9 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img alt="Aryan Vasudev — Developer & Founder, CSE @ PEC, Chandigarh" src="./assets/hero-light.svg" width="100%">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img alt="Aryan Vasudev — Developer & Founder, CSE @ PEC, Chandigarh" src="./assets/hero-light.svg" width="100%">
+  </picture>
+</p>
 
-I build practical web apps, AI study tools, and local-first software.
+<p align="center">
+  I build practical web apps, AI study tools, and local-first software.
+</p>
+
+<br>
 
 ## Building
 
@@ -13,14 +19,12 @@ I build practical web apps, AI study tools, and local-first software.
 > [**Sapience**](https://sapience-01.vercel.app) · [`sapience-01.vercel.app`](https://sapience-01.vercel.app)  
 > Turns any YouTube lecture in English, Hindi, or Hinglish into an interactive lesson with chapters, adaptive quizzes, and spaced-repetition revision.
 
-## Open source
+## Open Source
 
-| Project | What it does | Stack |
-| :-- | :-- | :-- |
-| [**Confluence**](https://github.com/aryanvasudev/Confluence) | Offline-first RSS reader that recommends independent blogs from anonymous co-subscription overlap. | TypeScript, React, Dexie, Vercel |
-| [**VoiceKey**](https://github.com/aryanvasudev/VoiceKey) | Private, offline voice typing for Linux, Windows, and Android, powered by on-device Whisper. | Rust, Tauri, Whisper |
-| [**Folio for Gemini**](https://github.com/aryanvasudev/Folio-for-Gemini) | Browser extension for Gemini with custom typography, eye-comfort themes, layout scaling, and UI decluttering. | TypeScript, WXT, Chrome MV3 |
-| [**American Sign Language Translator**](https://github.com/aryanvasudev/Sign-Language-Translator-Fingerspelling-Detector) | Real-time ASL fingerspelling to text and back, with integrated speech input and output. | Python, OpenCV, MediaPipe, Flask |
+- [**Confluence**](https://github.com/aryanvasudev/Confluence) — Offline-first RSS reader that recommends independent blogs from anonymous co-subscription overlap.
+- [**VoiceKey**](https://github.com/aryanvasudev/VoiceKey) — Private, offline voice typing for Linux, Windows, and Android in Rust & Tauri using on-device Whisper.
+- [**Folio for Gemini**](https://github.com/aryanvasudev/Folio-for-Gemini) — Browser extension for `gemini.google.com` with custom typography, eye-comfort themes, layout scaling, and UI decluttering.
+- [**American Sign Language Translator**](https://github.com/aryanvasudev/Sign-Language-Translator-Fingerspelling-Detector) — Real-time ASL fingerspelling-to-text, text-to-sign animations, and speech output built with OpenCV and MediaPipe.
 
 ## Toolkit
 
